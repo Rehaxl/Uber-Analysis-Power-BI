@@ -29,8 +29,8 @@ Key Statistics:
 | Driver Cancellations   | 7.45% (10.5K rides)          |
 
 
-
-| Column Name                       | Description                            |       ---------------------------------------------------------------------------- |
+| Column Name                       | Description                                                                  |
+| --------------------------------- | ---------------------------------------------------------------------------- |
 | Date                              | Date of the booking                                                          |
 | Time                              | Time of the booking                                                          |
 | Booking ID                        | Unique identifier for each ride                                              |
