@@ -20,47 +20,49 @@ The dataset captures ride-sharing activity across multiple vehicle types, highli
 
 Key Statistics:
 
-Metric	                     value
-Total Bookings	             148,770 rides
-Success Rate	             65.96% (93K completed rides)
-Cancellation Rate	         25% (37.43K cancelled bookings)
-Customer Cancellations	     19.15% (27K rides)
-Driver Cancellations	     7.45% (10.5K rides)
+| Metric                 | Value                        |
+| ---------------------- | ---------------------------- |
+| Total Bookings         | 148,770 rides                |
+| Success Rate           | 65.96% (93K completed rides) |
+| Cancellation Rate      | 25% (37.43K cancelled rides) |
+| Customer Cancellations | 19.15% (27K rides)           |
+| Driver Cancellations   | 7.45% (10.5K rides)          |
 
 
-📋 Data Schema
-Column Name	                      Description
-Date	                                   Date of the booking
-Time	                                   Time of the booking
-Booking ID	                               Unique identifier for each ride
-Booking Status	                            Status of booking (Completed, Cancelled, etc.)
-Customer ID	                                Unique identifier for customers
-Vehicle Type	                   Type of vehicle (Go Mini, Go Sedan, Auto, eBike/Bike, UberXL, Premier Sedan)
-Pickup Location	                            Ride starting location
-Drop Location	                            Ride destination
-Avg VTAT	                                Average Vehicle Time at Arrival
-Avg CTAT	                                Average Customer Time at Arrival
-Cancelled Rides by Customer	                Customer-initiated cancellations
-Reason for cancelling by Customer	        Explanation for customer cancellation
-Cancelled Rides by Driver	                Driver-initiated cancellations
-Driver Cancellation Reason	                Explanation for driver cancellation
-Incomplete Rides	                        Flag for incomplete rides
-Incomplete Rides                            Reason	Reason for incomplete rides
-Booking Value	                            Total fare amount
-Ride Distance	                            Distance covered (km)
-Driver Ratings	                            Rating given to driver (1-5)
-Customer Rating	                            Rating given by customer (1-5)
-Payment Method	                            UPI, Cash, Credit Card, Uber Wallet, Debit Card
+
+| Column Name                       | Description                            |       ---------------------------------------------------------------------------- |
+| Date                              | Date of the booking                                                          |
+| Time                              | Time of the booking                                                          |
+| Booking ID                        | Unique identifier for each ride                                              |
+| Booking Status                    | Status of booking (Completed, Cancelled, etc.)                               |
+| Customer ID                       | Unique identifier for customers                                              |
+| Vehicle Type                      | Type of vehicle (Go Mini, Go Sedan, Auto, eBike/Bike, UberXL, Premier Sedan) |
+| Pickup Location                   | Ride starting location                                                       |
+| Drop Location                     | Ride destination                                                             |
+| Avg VTAT                          | Average Vehicle Time at Arrival                                              |
+| Avg CTAT                          | Average Customer Time at Arrival                                             |
+| Cancelled Rides by Customer       | Customer-initiated cancellations                                             |
+| Reason for cancelling by Customer | Explanation for customer cancellation                                        |
+| Cancelled Rides by Driver         | Driver-initiated cancellations                                               |
+| Driver Cancellation Reason        | Explanation for driver cancellation                                          |
+| Incomplete Rides                  | Flag for incomplete rides                                                    |
+| Incomplete Rides Reason           | Reason for incomplete rides                                                  |
+| Booking Value                     | Total fare amount                                                            |
+| Ride Distance                     | Distance covered (km)                                                        |
+| Driver Ratings                    | Rating given to driver (1-5)                                                 |
+| Customer Rating                   | Rating given by customer (1-5)                                               |
+| Payment Method                    | UPI, Cash, Credit Card, Uber Wallet, Debit Card                              |
 
 
-🚗 Vehicle Fleet Coverage
-Vehicle Type	Total Bookings	Success Rate	Avg Distance	Total Distance
-Auto	         12.88K	          91.1%	           25.99 km	     602K km
-eBike/Bike	     11.46K	          91.1%	           26.11 km	     537K km
-Go Mini	         10.34K	          91.0%	           25.99 km	     482K km
-Go Sedan	     9.37K	          91.1%	           25.98 km	     433K km
-Premier Sedan	 6.28K	          91.2%	           25.95 km	     292K km
-UberXL	         1.53K	          92.2%	           25.72 km	     72K km
+
+| Vehicle Type  | Total Bookings | Success Rate | Avg Distance | Total Distance |
+| ------------- | -------------- | ------------ | ------------ | -------------- |
+| Auto          | 12.88K         | 91.1%        | 25.99 km     | 602K km        |
+| eBike/Bike    | 11.46K         | 91.1%        | 26.11 km     | 537K km        |
+| Go Mini       | 10.34K         | 91.0%        | 25.99 km     | 482K km        |
+| Go Sedan      | 9.37K          | 91.1%        | 25.98 km     | 433K km        |
+| Premier Sedan | 6.28K          | 91.2%        | 25.95 km     | 292K km        |
+| UberXL        | 1.53K          | 92.2%        | 25.72 km     | 72K km         |
 
 
 💰 Revenue Distribution by Payment Method
@@ -154,9 +156,7 @@ Optionally, view the demo GIF for a quick summary of insights.
 
 Source: NCR rides Dataset Uber
 
-Local CSV: ncr_ride_bookings.csv
-
-![Download Dataset](ncr_ride_bookings.csv)
+Local CSV:  download ncr_ride_bookings.csv from above repo.
 
 📌 Future Improvements
 
